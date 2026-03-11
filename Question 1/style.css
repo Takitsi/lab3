@@ -1,0 +1,61 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background: linear-gradient(135deg, #ffdee9, #ffc0cb); /* pink gradient */
+    text-align: center;
+    padding: 50px;   /* increased padding */
+    margin: 0;
+}
+
+.container {
+    background: linear-gradient(135deg, #ffe6f0, #fff0f5); /* pastel pink gradient */
+    padding: 30px;   /* more padding */
+    border-radius: 15px;
+    width: 550px;    /* wider container */
+    margin: auto;
+    box-shadow: 0 10px rgba(0,0,0,0.2);
+}
+
+input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+input:focus {
+    outline: none;
+    border-color: hotpink;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #ff69b4, #ff85c1); /* pink gradient */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+button:hover {
+    background: linear-gradient(135deg, #ff1493, #ff69b4); /* deeper pink */
+    transform: scale(1.05);
+}
+
+#words {
+    margin-top: 20px;
+}
+
+#words span {
+    margin-right: 8px;
+    text-decoration: underline;
+    color: deeppink;
+}
+
+#count {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 18px;
+    background: linear-gradient(90deg, #ffb6c1, #ff69b4); /* gradient text */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
